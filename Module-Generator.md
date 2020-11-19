@@ -1,6 +1,6 @@
 # Utilisation du générateur de modules
 
-/!\ le module _tkinter_ est nécessaire à l'utilisation du générateur de modules
+**/!\ le module _tkinter_ est nécessaire à l'utilisation du générateur de modules**
 
 La première fenêtre vous demande le nombre de colonnes de la future grille de création de votre module
 Celui-ci peut être augmenté et diminué avec les boutons à côté du nombre.
@@ -20,7 +20,7 @@ Il permet de sélectionner à l'aide du clique gauche le type du prochain obstac
 
 Lorsqu'un type d'obstacle est choisi dans le sélecteur, il suffit de délimiter les dimensions et l'emplacement du prochain obstacle à ajouter à l'aide de deux cliques gauches sur la grille. À la création de l'obstacle, ses caractéristiques sont affichées dans la console.
 
-/!\ Deux obstacles peuvent se toucher mais ne peuvent se pas superposer. Le cas échéant, un message d'erreur "Collision" est affiché dans la console.
+**/!\ Deux obstacles peuvent se toucher mais ne peuvent se pas superposer. Le cas échéant, un message d'erreur "Collision" est affiché dans la console.**
 
 Il est aussi possible d'effacer un obstacle en choisissant la fonctionnalité dans le sélecteur et en faisant un clique gauche sur l'obstacle en question.
 
