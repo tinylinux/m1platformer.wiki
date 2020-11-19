@@ -1,4 +1,4 @@
-**Utilisation du générateur de modules**
+# Utilisation du générateur de modules
 
 /!\ le module _tkinter_ est nécessaire à l'utilisation du générateur de modules
 
@@ -12,11 +12,11 @@ Elle se décompose en trois zones :
 * La grille de création
 * Les fonctionnalités tournées vers l'extérieur
 
-> Le sélecteur d'obstacle
+## Le sélecteur d'obstacle
 
 Il permet de sélectionner à l'aide du clique gauche le type du prochain obstacle à placer, ou de permettre d'effacer des obstacles.
 
-> La grille de création
+## La grille de création
 
 Lorsqu'un type d'obstacle est choisi dans le sélecteur, il suffit de délimiter les dimensions et l'emplacement du prochain obstacle à ajouter à l'aide de deux cliques gauches sur la grille. À la création de l'obstacle, ses caractéristiques sont affichées dans la console.
 
@@ -24,6 +24,6 @@ Lorsqu'un type d'obstacle est choisi dans le sélecteur, il suffit de délimiter
 
 Il est aussi possible d'effacer un obstacle en choisissant la fonctionnalité dans le sélecteur et en faisant un clique gauche sur l'obstacle en question.
 
-> Les fonctionnalités tournées vers l'extérieur
+## Les fonctionnalités tournées vers l'extérieur
 
 Deux fonctionnalités sont présentes ici. En premier le bouton "Liste obstacles" qui affiche dans la console l'ensemble des caractéristiques des obstacles présents sur la grille. En dessous, une zone de texte qui permet de rentrer un nom particulier de module, puis le bouton "Enregistrer" qui permet d'enregistrer la grille sous forme d'un fichier "_y1_\__y2_\__nom_.mdl" avec _y1_ la hauteur de l'obstacle le plus à gauche, _y2_ celle de l'obstacle le plus à droite et _nom_ le nom du module rentré dans la zone de texte précédente.
